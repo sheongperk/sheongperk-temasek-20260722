@@ -1,0 +1,155 @@
+/* Block: hero-banner
+ * Values extracted from source computed styles (section.animated-hero-banner)
+ * on https://www.temasek.com.sg/en/index
+ */
+
+/* Full-bleed: cancel the section max-width/padding constraints */
+.hero-banner-container .hero-banner-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+/* --- Block: full-bleed banner, content centred over background image --- */
+.hero-banner.block {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  min-height: 460px;              /* mobile */
+  padding: 96px 24px 64px;        /* mobile */
+  color: rgb(255 255 255);
+  text-align: center;
+}
+
+/* --- Row 1: background image, absolutely positioned to fill the block --- */
+.hero-banner.block > div:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  margin: 0;
+}
+
+/* --- Row 2: hero content (eyebrow + headline + CTA) --- */
+.hero-banner.block > div:last-child {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  width: 100%;
+  max-width: 1103px;              /* content container width from source */
+}
+
+.hero-banner.block > div:first-child > div,
+.hero-banner.block > div:first-child picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-banner.block > div:first-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* --- Eyebrow (first paragraph) --- */
+.hero-banner.block > div:last-child p:first-child {
+  margin: 0 0 20px;
+  font-size: 16px;                /* mobile */
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.5px;
+  color: rgb(255 255 255);
+}
+
+.hero-banner.block > div:last-child > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Headline --- */
+.hero-banner.block h1 {
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 32px;                /* mobile */
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: rgb(255 255 255);
+}
+
+/* --- CTA (link in last paragraph) --- */
+.hero-banner.block > div:last-child p:last-child {
+  margin: 10px 0 0;
+}
+
+.hero-banner.block a,
+.hero-banner.block a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  border: 0;
+  border-radius: 999px;
+  padding: 16px 34px;
+  background-color: rgb(255 255 255);
+  color: rgb(49 40 98);           /* Temasek purple */
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: normal;
+  text-decoration: none;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.hero-banner.block a:hover,
+.hero-banner.block a.button:any-link:hover {
+  background-color: rgb(255 255 255);
+  color: rgb(49 40 98);
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* fallback when no background image is authored */
+.hero-banner.block.no-image {
+  color: var(--text-color);
+  background-color: var(--light-color);
+}
+
+.hero-banner.block.no-image > div:last-child p:first-child,
+.hero-banner.block.no-image h1 {
+  color: var(--text-color);
+}
+
+/* --- Tablet / desktop --- */
+@media (width >= 900px) {
+  .hero-banner.block {
+    min-height: 720px;
+    padding: 200px 32px 120px;
+  }
+
+  .hero-banner.block > div:last-child p:first-child {
+    font-size: 20px;
+  }
+
+  .hero-banner.block h1 {
+    padding: 0 60px;
+    font-size: 42px;
+    line-height: 1;
+  }
+}
+
+@media (width >= 1200px) {
+  .hero-banner.block {
+    min-height: 900px;
+    padding: 240px 32px 160px;
+  }
+
+  .hero-banner.block h1 {
+    padding: 0 120px;
+  }
+}

@@ -7,7 +7,9 @@ helix-importer-ui
 .DS_Store
 *.bak
 .idea
+drafts/
 
 # Ensure these files are tracked
 !CLAUDE.md
 !AGENTS.md
+migration-work/navigation-validation/

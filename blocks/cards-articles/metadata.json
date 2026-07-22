@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-articles",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-07-22T16:03:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.temasek.com.sg/en/index",
+    "originPage": "Temasek corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "article",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + linked title + category/date meta",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "latest news / stories listings",
+      "article or press-release card grids with a thumbnail, headline link and category/date line",
+      "content that may be filtered by category or scrolled in a carousel"
+    ],
+    "notSuitableFor": [
+      "feature banners (use hero-teaser)",
+      "text-only card lists (use cards 'no images' variant)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-07-22T16:03:00.000Z"
+  },
+  "notes": "On the source homepage this cards set is presented as a horizontally-scrolling carousel with a category dropdown filter and 'View All' link. The card content model is captured here; dynamic filtering/scroll controls are additional behavior to layer on in the carousel/list implementation."
+}

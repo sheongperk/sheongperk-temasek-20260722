@@ -1,0 +1,17 @@
+:root {
+  --heading-font-family: "Roboto", helvetica, arial, sans-serif;
+  --body-font-family: "Roboto", helvetica, arial, sans-serif;
+  --background-color: rgb(255 255 255);
+  --text-color: rgb(33 44 47);
+  --link-color: rgb(33 44 47);
+  --link-hover-color: rgb(0 0 0);
+  --section-padding: 98.6px;
+  --nav-height: 97px;
+  --content-max-width: 1500px;
+  --heading-size-xxl: 40px;
+  --heading-size-xl: 24px;
+  --heading-size-l: 18px;
+  --heading-size-m: 20px;
+  --heading-size-s: 18px;
+  --heading-size-xs: 16px;
+}

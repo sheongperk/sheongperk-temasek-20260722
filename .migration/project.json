@@ -1,0 +1,10 @@
+{
+  "type": "doc",
+  "sites": {
+    "sheongperk-temasek-20260722": {
+      "previewOrg": "sheongperk",
+      "previewSite": "sheongperk-temasek-20260722",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}

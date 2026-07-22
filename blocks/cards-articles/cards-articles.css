@@ -1,0 +1,90 @@
+/* cards-articles -- "Latest stories and news"
+   Values extracted from source computed styles (temasek.com.sg):
+   card bg #fff, radius 4px, no shadow; image 4:3 cover;
+   title 16px/700 line-height 20.8px color rgb(45,24,77) (Temasek purple);
+   meta 14px/300 line-height 20px color rgb(96,112,116) (grey). */
+
+.cards-articles > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.cards-articles > ul > li {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* image on top -- 4:3 thumbnail, cover crop */
+.cards-articles .cards-articles-card-image {
+  line-height: 0;
+}
+
+.cards-articles .cards-articles-card-image picture,
+.cards-articles .cards-articles-card-image img {
+  display: block;
+  width: 100%;
+}
+
+.cards-articles .cards-articles-card-image img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* text body */
+.cards-articles .cards-articles-card-body {
+  padding: 20px 0 0;
+}
+
+/* title */
+.cards-articles .cards-articles-card-body h3 {
+  margin: 0;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3; /* 20.8px */
+  color: rgb(45 24 77);
+}
+
+.cards-articles .cards-articles-card-body h3 a:any-link {
+  color: rgb(45 24 77);
+  text-decoration: none;
+}
+
+.cards-articles .cards-articles-card-body h3 a:hover {
+  color: rgb(45 24 77);
+  text-decoration: underline;
+}
+
+/* category / date meta line */
+.cards-articles .cards-articles-card-body p {
+  margin: 12px 0 0;
+  font-family: var(--body-font-family);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 20px;
+  color: rgb(96 112 116);
+}
+
+/* tablet */
+@media (width >= 600px) {
+  .cards-articles > ul {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+/* desktop -- source shows ~4 cards across (~280px content each) */
+@media (width >= 900px) {
+  .cards-articles > ul {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
