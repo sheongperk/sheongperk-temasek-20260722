@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "projectType": "doc"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.temasek.com.sg/en/index"
+      ],
+      "representativeUrl": "https://www.temasek.com.sg/en/index",
+      "coverageGaps": [],
+      "description": "Temasek corporate homepage: animated hero banner, latest stories/news carousel, feature teasers (sustainability, portfolio evolution, community), header alert, navigation header and site footer.",
+      "blocks": [
+        {
+          "name": "hero-banner",
+          "instances": [
+            "body > div.page > div.html.parbase > section.animated-hero-banner",
+            "section.animated-hero-banner"
+          ]
+        },
+        {
+          "name": "cards-articles",
+          "instances": [
+            "body > div.page > div.stories-carousel.articles-carousel.parbase",
+            ".stories-carousel.articles-carousel"
+          ]
+        },
+        {
+          "name": "hero-teaser",
+          "instances": [
+            "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(1)",
+            "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(4)",
+            "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(6)"
+          ]
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "body > div.page > div.par.parsys > div.fullwidth_shade_wrapper",
+            ".fullwidth_shade_wrapper"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Animated Hero Banner",
+          "selector": "body > div.page > div.html.parbase",
+          "style": null,
+          "blocks": [
+            "hero-banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Latest Stories and News",
+          "selector": "body > div.page > div.stories-carousel.articles-carousel.parbase",
+          "style": null,
+          "blocks": [
+            "cards-articles"
+          ],
+          "defaultContent": [
+            "h2"
+          ]
+        },
+        {
+          "id": "section-3",
+          "name": "Sustainability Feature Teaser",
+          "selector": "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(1)",
+          "style": null,
+          "blocks": [
+            "hero-teaser"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Positioning Ourselves",
+          "selector": "body > div.page > div.par.parsys > div:nth-of-type(3)",
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "A Journey of Growth",
+          "selector": "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(4)",
+          "style": null,
+          "blocks": [
+            "hero-teaser"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7",
+          "name": "Making a Difference",
+          "selector": "body > div.page > div.par.parsys > div.teaser.parbase.section:nth-of-type(6)",
+          "style": null,
+          "blocks": [
+            "hero-teaser"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

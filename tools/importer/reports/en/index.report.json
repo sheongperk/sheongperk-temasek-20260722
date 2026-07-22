@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.temasek.com.sg/en/index",
+  "path": "en/index",
+  "timestamp": "2026-07-22T17:03:51.175Z",
+  "title": "Temasek",
+  "template": "homepage",
+  "blocks": [
+    "hero-banner",
+    "cards-articles",
+    "hero-teaser",
+    "hero-teaser",
+    "hero-teaser",
+    "columns-feature"
+  ]
+}
